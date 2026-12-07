@@ -1,4 +1,4 @@
-import { Users, Database, Settings, UserPlus, LayoutDashboard } from "lucide-react";
+import { Database, Settings, UserPlus, LayoutDashboard } from "lucide-react";
 
 export const attendanceData = [
   {
