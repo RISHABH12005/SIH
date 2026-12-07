@@ -1,6 +1,6 @@
-import React, { use, useState } from 'react';
+import React, { useState } from 'react';
 import { Eye, EyeOff, Activity, User, Mail, Lock, ArrowRight } from 'lucide-react';
-import { toast, ToastContainer } from 'react-toastify';
+import { toast } from 'react-toastify';
 import { useNavigate } from 'react-router';
 import { useUserStore } from '../../store/user';
 
